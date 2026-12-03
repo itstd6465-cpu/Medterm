@@ -1,6 +1,6 @@
 # SmartPlan
 
-SE442 Mobile Software Engineering - midterm project covering Labs 1 to 7 in one .NET MAUI (.NET 10) app.
+SE442 Mobile Software Engineering - midterm project 
 
 - [Project guide (Arabic)](دليل_المشروع_والتشغيل.md)
 - [Lab-by-lab mapping (English)](LABS_MAPPING.md)
